@@ -18,13 +18,13 @@ A Terraform module for managing [AWS Key Management Service](https://docs.aws.am
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 5.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.8, < 7.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | ~> 5.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.8, < 7.0 |
 
 ---
 
@@ -69,7 +69,7 @@ The module always renders the key policy from a JSON template, so `./json/kms/vs
 
 ```hcl
 module "kms" {
-  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v1.1"
+  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v2.0"
 
   accountID   = "123456789012"
   region      = "eu-west-1"
@@ -84,7 +84,7 @@ Create a multi region symmetric key with a longer deletion window and policy tem
 
 ```hcl
 module "kms_multi_region" {
-  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v1.1"
+  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v2.0"
 
   accountID   = "123456789012"
   region      = "eu-west-1"
@@ -105,7 +105,7 @@ Create an asymmetric RSA key pair used for signing and verification instead of e
 
 ```hcl
 module "kms_signing" {
-  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v1.1"
+  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v2.0"
 
   accountID   = "123456789012"
   region      = "eu-west-1"
@@ -126,7 +126,7 @@ Create an HMAC key used to generate and verify message authentication codes:
 
 ```hcl
 module "kms_hmac" {
-  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v1.1"
+  source = "git::https://github.com/virsas/terraform-aws-kms.git?ref=v2.0"
 
   accountID   = "123456789012"
   region      = "eu-west-1"
