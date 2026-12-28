@@ -1,45 +1,45 @@
 variable "json_path" {
-  description           = "By default the json files are located in ./json/kms directory with names *NAME*.json."
-  type                  = string
-  default               = "./json/kms"
+  description = "By default the json files are located in ./json/kms directory with names *NAME*.json."
+  type        = string
+  default     = "./json/kms"
 }
 
 variable "accountID" {
-  description           = "The AWS account ID"
-  type                  = string
+  description = "The AWS account ID"
+  type        = string
 }
 
 variable "region" {
-  description           = "The AWS region"
-  type                  = string
+  description = "The AWS region"
+  type        = string
 }
 
 variable "name" {
-  description           = "Name of the KMS used by the tag and json file"
-  type                  = string
+  description = "Name of the KMS used by the tag and json file"
+  type        = string
 }
 
 variable "description" {
-  description           = "Description for the key"
-  type                  = string
+  description = "Description for the key"
+  type        = string
 }
 
 variable "days_before_delete" {
-  description           = "The waiting period before the key is deleted in number of days. Must be from 7 to 30 days. By default it is 7 days."
-  type                  = number
-  default               = 7
+  description = "The waiting period before the key is deleted in number of days. Must be from 7 to 30 days. By default it is 7 days."
+  type        = number
+  default     = 7
 }
 
 variable "enable_key_rotation" {
-  description           = "Enable / Disable key rotation. By default it is enabled and for security reasons it should stay that way,"
-  type                  = bool
-  default               = true
+  description = "Enable / Disable key rotation. By default it is enabled and for security reasons it should stay that way,"
+  type        = bool
+  default     = true
 }
 
 variable "multi_region" {
-  description           = "Enable / Disable multi region keys. By default it is disabled"
-  type                  = bool
-  default               = false
+  description = "Enable / Disable multi region keys. By default it is disabled"
+  type        = bool
+  default     = false
 }
 
 variable "key_usage" {
